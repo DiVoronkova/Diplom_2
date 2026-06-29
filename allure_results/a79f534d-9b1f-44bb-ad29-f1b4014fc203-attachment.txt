@@ -1,0 +1,1 @@
+[33mWARNING [0m conftest:conftest.py:18 Не удалось удалить пользоваетля с token Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNDJkNDBiOTg0MjcwMDAxYmVhZjI3NiIsImlhdCI6MTc4Mjc2NDU1NSwiZXhwIjoxNzgyNzY1NzU1fQ.1CilArbcCguhLaONjEguA838sO2VpY6CqmgISEjdE-E. Статус: 202, Ответ: {'success': True, 'message': 'User successfully removed'}
